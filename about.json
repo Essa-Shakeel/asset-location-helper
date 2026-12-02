@@ -1,0 +1,11 @@
+{
+  "features": [
+    "Places each asset class in the TFSA, RRSP or non-registered account, with a reason for every placement",
+    "Puts bonds and REITs in the RRSP, US equity in the RRSP for the treaty withholding exemption, and Canadian equity in the non-registered account for the dividend tax credit",
+    "Marks any placement that spills to a second-choice account because the first was full",
+    "Places every dollar to the cent, and flags any balance or target left over",
+    "Stacked chart of dollars by asset class in each account, all calculated in your browser"
+  ],
+  "how": "Asset classes are placed in a fixed priority order, each taking room in its first-choice account before its second. Bonds and REITs prefer the RRSP, US equity the RRSP, international equity the TFSA, Canadian equity the non-registered account, and cash whatever room is left. Placements in each account sum to its balance when the targets match the balances.",
+  "topics": ["asset-location", "tfsa", "rrsp", "canadian-investing", "tax-planning"]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "asset-location-helper",
+  "version": "1.0.0",
+  "description": "Which ETF goes in your TFSA, RRSP or taxable account? A clear placement plan.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "author": "Essa Shakeel (https://www.essashakeel.com)",
+  "homepage": "https://essa-shakeel.github.io/asset-location-helper/",
+  "scripts": {
+    "test": "node --test \"test/*.test.mjs\"",
+    "start": "npx --yes serve ."
+  }
+}
